@@ -6,7 +6,7 @@
     /* ---------- 1. Who it's for --------------------------------------------- */
     name: "Dodo",          // her name, the way you'd write it in a sentence
     nickname: "Betuuu",    // what you call her. "" = use her name instead
-    lights: "HBD DODO",    // what the sign spells at the big moment (up to 20 letters)
+    lights: "HBD KITKAT",    // what the sign spells at the big moment (up to 20 letters)
     portrait: "assets/images/person.jpeg",  // her picture for the "Starring" slide. "" = none
   
     /* ---------- 2. Who it's from -------------------------------------------- */
